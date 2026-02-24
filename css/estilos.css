@@ -1,0 +1,182 @@
+@charset "UTF-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* UTILITÁRIOS */
+.u-container {
+  padding: 3rem 10vw;
+}
+
+.u-title {
+  font-size: 2rem;
+  margin-bottom: 3rem;
+  color: #1f3c88;
+}
+
+.u-text-center {
+  text-align: center;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 5vw;
+  background-color: #1f3c88;
+  color: #ffffff;
+}
+.header__logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.header__menu {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+.header__menu-link {
+  font-size: 0.95rem;
+}
+
+/* HERO */
+.hero {
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  padding: 0 10vw;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f") center/cover no-repeat;
+}
+.hero__content {
+  max-width: 600px;
+  color: #ffffff;
+}
+.hero__title {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+.hero__text {
+  font-size: 1rem;
+}
+
+/* ABOUT */
+.about {
+  background-color: #ffffff;
+}
+.about__text {
+  max-width: 800px;
+}
+
+/* SERVICES */
+.services {
+  background-color: #f5f7fa;
+}
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.service-card {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+.service-card__title {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* TESTIMONIALS */
+.testimonials__list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.testimonial {
+  background-color: #f5f7fa;
+  padding: 1.5rem;
+  border-left: 4px solid #1f3c88;
+}
+.testimonial__author {
+  display: block;
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+/* CONTACT */
+.contact__container {
+  display: flex;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.contact__info {
+  flex: 1;
+}
+
+.contact__form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact__input,
+.contact__textarea {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.contact__button {
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background-color: #1f3c88;
+  color: #ffffff;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #1f3c88;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .header__menu {
+    gap: 1rem;
+  }
+  .hero__title {
+    font-size: 2rem;
+  }
+  .contact__container {
+    flex-direction: column;
+  }
+}
+
+/*# sourceMappingURL=estilos.css.map */

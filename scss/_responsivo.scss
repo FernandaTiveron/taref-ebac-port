@@ -1,0 +1,15 @@
+@use 'variaveis' as *;
+
+@media (max-width: 768px) {
+  .header__menu {
+    gap: 1rem;
+  }
+
+  .hero__title {
+    font-size: 2rem;
+  }
+
+  .contact__container {
+    flex-direction: column;
+  }
+}
