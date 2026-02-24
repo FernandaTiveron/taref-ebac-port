@@ -5,118 +5,135 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Agência Criativa Web</title>
 
-    <!-- Fonte Google -->
+    <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
-    <!-- CSS externo -->
+    <!-- CSS -->
     <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
-    <!-- ================= HEADER ================= -->
+    <!-- ==================================================
+         HEADER
+    ================================================== -->
     <header class="header">
-        <div class="logo">Agência Criativa Web</div>
+        <div class="header__logo">Agência Criativa Web</div>
 
-        <nav class="nav">
-            <ul class="menu">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#sobre">Sobre Nós</a></li>
-                <li><a href="#servicos">Serviços</a></li>
-                <li><a href="#depoimentos">Depoimentos</a></li>
-                <li><a href="#contato">Contato</a></li>
+        <nav>
+            <ul class="header__menu">
+                <li><a class="header__menu-link" href="#home">Home</a></li>
+                <li><a class="header__menu-link" href="#sobre">Sobre Nós</a></li>
+                <li><a class="header__menu-link" href="#servicos">Serviços</a></li>
+                <li><a class="header__menu-link" href="#depoimentos">Depoimentos</a></li>
+                <li><a class="header__menu-link" href="#contato">Contato</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- ================= HOME ================= -->
-    <section id="home" class="home">
-        <div class="home-texto">
-            <h1>Design digital que conecta marcas e pessoas</h1>
-            <p>Criamos experiências digitais modernas, funcionais e centradas no usuário.</p>
+    <!-- ==================================================
+         HERO / HOME
+    ================================================== -->
+    <section id="home" class="hero">
+        <div class="hero__content">
+            <h1 class="hero__title">
+                Design digital que conecta marcas e pessoas
+            </h1>
+            <p class="hero__text">
+                Criamos experiências digitais modernas, funcionais e centradas no usuário.
+            </p>
         </div>
     </section>
 
-    <!-- ================= SOBRE ================= -->
-    <section id="sobre" class="sobre">
-        <h2>Sobre Nós</h2>
-        <p>
+    <!-- ==================================================
+         SOBRE
+    ================================================== -->
+    <section id="sobre" class="about u-container">
+        <h2 class="u-title">Sobre Nós</h2>
+        <p class="about__text">
             Somos uma agência de design digital focada em criar soluções criativas,
             estratégicas e eficientes. Acreditamos no poder do design como ferramenta
             de transformação e comunicação.
         </p>
     </section>
 
-    <!-- ================= SERVIÇOS ================= -->
-    <section id="servicos" class="servicos">
-        <h2>Nossos Serviços</h2>
+    <!-- ==================================================
+         SERVIÇOS
+    ================================================== -->
+    <section id="servicos" class="services u-container">
+        <h2 class="u-title">Nossos Serviços</h2>
 
-        <div class="grid-servicos">
-            <div class="card">
-                <h3>Design Gráfico</h3>
+        <div class="services__grid">
+            <article class="service-card">
+                <h3 class="service-card__title">Design Gráfico</h3>
                 <p>Identidade visual, peças digitais e materiais gráficos.</p>
-            </div>
+            </article>
 
-            <div class="card">
-                <h3>Desenvolvimento Web</h3>
+            <article class="service-card">
+                <h3 class="service-card__title">Desenvolvimento Web</h3>
                 <p>Sites modernos, responsivos e otimizados.</p>
-            </div>
+            </article>
 
-            <div class="card">
-                <h3>UX/UI Design</h3>
+            <article class="service-card">
+                <h3 class="service-card__title">UX/UI Design</h3>
                 <p>Experiências centradas no usuário e interfaces intuitivas.</p>
-            </div>
+            </article>
 
-            <div class="card">
-                <h3>Branding</h3>
+            <article class="service-card">
+                <h3 class="service-card__title">Branding</h3>
                 <p>Construção e fortalecimento da marca no digital.</p>
-            </div>
+            </article>
         </div>
     </section>
 
-    <!-- ================= DEPOIMENTOS ================= -->
-    <section id="depoimentos" class="depoimentos">
-        <h2>Depoimentos</h2>
+    <!-- ==================================================
+         DEPOIMENTOS
+    ================================================== -->
+    <section id="depoimentos" class="testimonials u-container">
+        <h2 class="u-title">Depoimentos</h2>
 
-        <div class="lista-depoimentos">
-            <blockquote>
+        <div class="testimonials__list">
+            <blockquote class="testimonial">
                 “A Agência Criativa Web transformou completamente nossa presença digital.”
-                <span>— João Silva</span>
+                <span class="testimonial__author">— João Silva</span>
             </blockquote>
 
-            <blockquote>
+            <blockquote class="testimonial">
                 “Profissionais criativos, organizados e extremamente comprometidos.”
-                <span>— Mariana Costa</span>
+                <span class="testimonial__author">— Mariana Costa</span>
             </blockquote>
         </div>
     </section>
 
-    <!-- ================= CONTATO ================= -->
-    <section id="contato" class="contato">
-        <h2>Contato</h2>
+    <!-- ==================================================
+         CONTATO
+    ================================================== -->
+    <section id="contato" class="contact u-container">
+        <h2 class="u-title">Contato</h2>
 
-        <div class="contato-container">
-            <div class="info">
+        <div class="contact__container">
+            <div class="contact__info">
                 <p><strong>Endereço:</strong> Av. Criatividade, 123</p>
                 <p><strong>Telefone:</strong> (11) 99999-9999</p>
                 <p><strong>Email:</strong> contato@agenciacriativaweb.com</p>
             </div>
 
-            <form class="form-contato">
-                <input type="text" placeholder="Seu nome" required>
-                <input type="email" placeholder="Seu e-mail" required>
-                <textarea placeholder="Sua mensagem" rows="4" required></textarea>
-                <button type="submit">Enviar</button>
+            <form class="contact__form">
+                <input class="contact__input" type="text" placeholder="Seu nome" required>
+                <input class="contact__input" type="email" placeholder="Seu e-mail" required>
+                <textarea class="contact__textarea" rows="4" placeholder="Sua mensagem" required></textarea>
+                <button class="contact__button" type="submit">Enviar</button>
             </form>
         </div>
     </section>
 
-    <!-- ================= FOOTER ================= -->
+    <!-- ==================================================
+         FOOTER
+    ================================================== -->
     <footer class="footer">
         <p>© 2026 Agência Criativa Web. Todos os direitos reservados.</p>
     </footer>
 
 </body>
 </html>
-

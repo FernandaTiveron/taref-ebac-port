@@ -1,164 +1,239 @@
-/* ================= RESET ================= */
+/* =====================================================
+   BASE / RESET
+   ===================================================== */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* ================= VARIÁVEIS ================= */
 :root {
-    --cor-primaria: #1f3c88;
-    --cor-secundaria: #f5f7fa;
-    --cor-texto: #333;
-    --fonte-principal: 'Poppins', sans-serif;
+    /* Cores */
+    --color-primary: #1f3c88;
+    --color-secondary: #f5f7fa;
+    --color-text: #333;
+    --color-white: #ffffff;
+
+    /* Tipografia */
+    --font-main: 'Poppins', sans-serif;
+
+    /* Espaçamentos */
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 3rem;
+
+    /* Bordas */
+    --radius-sm: 6px;
+    --radius-md: 8px;
 }
 
-/* ================= GERAL ================= */
+/* =====================================================
+   BASE / ELEMENTOS GLOBAIS
+   ===================================================== */
 body {
-    font-family: var(--fonte-principal);
-    color: var(--cor-texto);
+    font-family: var(--font-main);
+    color: var(--color-text);
     line-height: 1.6;
 }
 
-/* ================= HEADER ================= */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =====================================================
+   UTILITÁRIOS (REUTILIZÁVEIS)
+   ===================================================== */
+.u-container {
+    padding: var(--spacing-lg) 10vw;
+}
+
+.u-title {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-lg);
+    color: var(--color-primary);
+}
+
+.u-text-center {
+    text-align: center;
+}
+
+/* =====================================================
+   HEADER (BLOCO)
+   ===================================================== */
 .header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1.5rem 5vw;
-    background-color: var(--cor-primaria);
-    color: #fff;
+    padding: var(--spacing-md) 5vw;
+    background-color: var(--color-primary);
+    color: var(--color-white);
 }
 
-.logo {
+.header__logo {
     font-size: 1.5rem;
     font-weight: 600;
 }
 
-.menu {
+.header__menu {
     list-style: none;
     display: flex;
     gap: 2rem;
 }
 
-.menu a {
-    color: #fff;
-    text-decoration: none;
+.header__menu-link {
     font-size: 0.95rem;
 }
 
-/* ================= HOME ================= */
-.home {
+/* =====================================================
+   HERO / HOME
+   ===================================================== */
+.hero {
     height: 70vh;
-    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
-                url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f")
-                center/cover no-repeat;
     display: flex;
     align-items: center;
     padding: 0 10vw;
+    background:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f")
+        center / cover no-repeat;
 }
 
-.home-texto {
-    color: #fff;
+.hero__content {
     max-width: 600px;
+    color: var(--color-white);
 }
 
-.home-texto h1 {
+.hero__title {
     font-size: 2.5rem;
-    margin-bottom: 1rem;
+    margin-bottom: var(--spacing-md);
 }
 
-/* ================= SEÇÕES ================= */
-section {
-    padding: 4rem 10vw;
+.hero__text {
+    font-size: 1rem;
 }
 
-section h2 {
-    margin-bottom: 2rem;
-    font-size: 2rem;
-    color: var(--cor-primaria);
+/* =====================================================
+   ABOUT / SOBRE
+   ===================================================== */
+.about {
+    background-color: var(--color-white);
 }
 
-/* ================= SERVIÇOS ================= */
-.grid-servicos {
+.about__text {
+    max-width: 800px;
+}
+
+/* =====================================================
+   SERVICES / SERVIÇOS
+   ===================================================== */
+.services {
+    background-color: var(--color-secondary);
+}
+
+.services__grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 2rem;
 }
 
-.card {
-    background-color: var(--cor-secundaria);
-    padding: 2rem;
-    border-radius: 8px;
+.service-card {
+    background-color: var(--color-white);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
 }
 
-/* ================= DEPOIMENTOS ================= */
-.lista-depoimentos {
+.service-card__title {
+    font-size: 1.2rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+/* =====================================================
+   TESTIMONIALS / DEPOIMENTOS
+   ===================================================== */
+.testimonials__list {
     display: flex;
     flex-direction: column;
-    gap: 1.5rem;
+    gap: var(--spacing-md);
 }
 
-blockquote {
-    background-color: var(--cor-secundaria);
-    padding: 1.5rem;
-    border-left: 4px solid var(--cor-primaria);
+.testimonial {
+    background-color: var(--color-secondary);
+    padding: var(--spacing-md);
+    border-left: 4px solid var(--color-primary);
 }
 
-blockquote span {
+.testimonial__author {
     display: block;
-    margin-top: 0.5rem;
+    margin-top: var(--spacing-sm);
     font-weight: 600;
 }
 
-/* ================= CONTATO ================= */
-.contato-container {
+/* =====================================================
+   CONTACT / CONTATO
+   ===================================================== */
+.contact__container {
     display: flex;
-    gap: 3rem;
+    gap: var(--spacing-lg);
     flex-wrap: wrap;
 }
 
-.form-contato {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
+.contact__info {
     flex: 1;
 }
 
-.form-contato input,
-.form-contato textarea {
+.contact__form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.contact__input,
+.contact__textarea {
     padding: 0.75rem;
     font-size: 1rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid #ccc;
 }
 
-.form-contato button {
+.contact__button {
     padding: 0.75rem;
-    background-color: var(--cor-primaria);
-    color: #fff;
+    background-color: var(--color-primary);
+    color: var(--color-white);
     border: none;
     cursor: pointer;
+    border-radius: var(--radius-sm);
 }
 
-/* ================= FOOTER ================= */
+/* =====================================================
+   FOOTER
+   ===================================================== */
 .footer {
+    background-color: var(--color-primary);
+    color: var(--color-white);
     text-align: center;
-    padding: 1.5rem;
-    background-color: var(--cor-primaria);
-    color: #fff;
+    padding: var(--spacing-md);
 }
 
-/* ================= RESPONSIVO ================= */
+/* =====================================================
+   RESPONSIVIDADE
+   ===================================================== */
 @media (max-width: 768px) {
-    .menu {
+    .header__menu {
         gap: 1rem;
-        font-size: 0.85rem;
     }
 
-    .home-texto h1 {
+    .hero__title {
         font-size: 2rem;
     }
 
-    .contato-container {
+    .contact__container {
         flex-direction: column;
     }
 }
